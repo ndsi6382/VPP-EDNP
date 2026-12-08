@@ -1,4 +1,2 @@
-./Data/Rabobank/GN.gpickle filter=lfs diff=lfs merge=lfs -text
-./Data/Rabobank/GT.gpickle filter=lfs diff=lfs merge=lfs -text
 Data/Rabobank/GN.gpickle filter=lfs diff=lfs merge=lfs -text
 Data/Rabobank/GT.gpickle filter=lfs diff=lfs merge=lfs -text

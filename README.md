@@ -29,7 +29,7 @@ The artefact requires Python 3.12+, Jupyter Notebook, and Conda. Python dependen
 - `Collate.ipynb` collates the produced generated-graph measurements and outputs results as `.csv` files to `Results/Releases`.
 - `query_noise_plots.py` runs the noise-calibration experiments to generate the plots in Section 5.1 of the paper. These are output to `Results/Queries/`.
 
-Additionally for convenience, two Bash scripts, `fast_generate.sh` and `fast_measure.sh`, are included to run `generate.py` and `measure.py` in parallel batches. Please check the scripts (and adjust as necessary) before executing to ensure that it does not overload your environment. Usage instructions are included as comments in the scripts.
+Since evaluation times can be quite time-consuming (subject to computational resources), two Bash scripts, `fast_generate.sh` and `fast_measure.sh`, are included to run `generate.py` and `measure.py` in parallel batches. Please check the scripts (and adjust as necessary) before executing to ensure that it does not overload your environment. Usage instructions are included as comments in the respective scripts.
 
 
 ## Example Order of Execution
